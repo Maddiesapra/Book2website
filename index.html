@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Full Page Cover</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+      overflow: hidden;
+      font-family: "Playfair Display", serif;
+    }
+
+    .heading-img {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      object-fit: contain; 
+      object-position: center;
+      z-index: -1;
+    }
+
+    .cta-box {
+      position: absolute;
+      top: 40px;
+      right: 55px;
+      background: rgba(255, 255, 255, 0.9);
+      padding: 20px 35px;
+      border-radius: 80px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      backdrop-filter: blur(6px);
+    }
+
+    .cta-box h1 {
+      font-size: 36px;
+      margin: 0;
+      letter-spacing: 1px;
+      white-space: nowrap;
+    }
+
+    .arrow-btn {
+      background: none;
+      border: none;
+      font-size: 60px;
+      cursor: pointer;
+      color: rgb(0, 0, 0);
+      text-decoration: none;
+      line-height: 1;
+      transition: transform 0.2s ease;
+    }
+
+    .arrow-btn:hover {
+      transform: translateX(5px);
+    }
+  </style>
+</head>
+<body>
+  <img class="heading-img" src="PBcover.png" alt="homepage">
+  <div class="cta-box">
+    <h1>LET'S GET PERFECT</h1>
+    <a href="toc.html" class="arrow-btn">&rarr;</a>
+  </div>
+</body>
+</html>
